@@ -1,0 +1,80 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+header{
+  width: 96vw;
+  height: 15vh;
+  background: #E294F7;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 0 30px;
+}
+section{
+  margin: 5%;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+
+}
+.formulario-futuro {
+  background: #E5BBF0;
+  padding: 20px;
+  border-radius: 15px;
+  width: 80vw;
+  margin: 0 auto;
+  text-align: center;
+}
+
+input, textarea {
+  width: 80%;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+}
+
+.button {
+  padding: 10px 20px;
+  background: #A364E0;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.articulo3{
+  width: 87vw;
+  height: 10vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  margin-left: 5%;
+  margin-right: 5%;
+}
+.boton{
+  width: 15vw;
+  height: 5vh;
+  text-align: center;
+  margin: 2%;
+  padding: 10px;
+  background: #E5BBF0;
+  color: #000;
+  border-radius: 5px;
+}
+
+.button:hover {
+  background: #8733c9;
+}
+footer{
+  width: 96vw;
+  height: 20vh;
+  background: #E294F7;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 0 30px;
+}
